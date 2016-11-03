@@ -13,7 +13,7 @@ Every member has completed the basic insert-delete-update-select operations of a
 # Seda Bilgin
 
 - Contact page
-![contactPage]https://s12.postimg.org/lo36ncuz1/contact.jpg
+![contactPage](https://s12.postimg.org/lo36ncuz1/contact.jpg)
 
 ![contactPage1]https://s11.postimg.org/q76gx236b/contact1.jpg
 
