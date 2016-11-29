@@ -18,7 +18,7 @@ After follow (Ajax):
 ![followed-user](https://raw.githubusercontent.com/itucsdb1630/itucsdb1630/master/static/emin/milestone5/user-after-follow.png)
 
 And auto dismissable warnings (hides after 5 seconds):
-![warning](https://raw.githubusercontent.com/itucsdb1630/itucsdb1630/master/static/emin/milestone5/user-after-follow.png)
+![warning](https://raw.githubusercontent.com/itucsdb1630/itucsdb1630/master/static/emin/milestone5/unfollow-warning.png)
 
 * Status codes from follow json view:
 
