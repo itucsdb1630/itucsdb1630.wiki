@@ -34,3 +34,9 @@ And auto dismissable warnings (hides after 5 seconds):
 # Onur Can Carkci
 
 # Seda Bilgin
+- Contact Admin page comment "show"
+![show](https://s12.postimg.org/iu0qfnje5/image.jpg)
+![show1](https://s22.postimg.org/d50xrahlt/image.jpg)
+
+- Contact Admin page comment "add" 
+![add](https://s22.postimg.org/rboazounl/image.jpg)
