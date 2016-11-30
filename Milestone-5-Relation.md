@@ -1,6 +1,7 @@
 # Relations
 
-Every member has completed the basic insert-delete-update-select operations of at least one entity. The wiki contains screenshots of the application regarding these operations.
+Every member completes the add-delete-update-select operations of at least two entities which are
+connected by a foreign key. The interface contains proper visual elements (like selection boxes) to establish this foreign key relationship (the user doesn't have to type database ids). The wiki contains screenshots of the application regarding these operations.
 
 # Emre Eroglu
 
